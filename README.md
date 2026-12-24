@@ -4,7 +4,7 @@ A Full-Stack Payroll Management System built using:
 
 - **Backend:** Spring Boot (Microservice-ready)
 - **Frontend:** Angular + Bootstrap 5
-- **Database:** MySQL
+- **Database:** H2
 - **PDF Generation:** Payslip Download
 - **Role-based Access:** HR & Employee Views
 
